@@ -826,7 +826,7 @@ function fit(){
  var l1=h.querySelector('.l1'),l2=h.querySelector('.l2');
  if(!l1||!l2)return;
  [l1,l2].forEach(function(e){e.style.fontSize='';e.style.display='inline-block'});
- var W=h.parentElement.clientWidth/2,base=parseFloat(getComputedStyle(h).fontSize);
+ var W=h.parentElement.clientWidth*0.8333,base=parseFloat(getComputedStyle(h).fontSize);
  var w1=l1.getBoundingClientRect().width,w2=l2.getBoundingClientRect().width;
  if(!w1||!w2||!W)return;
  var s1=base*W/w1,s2=base*W/w2,k=Math.min(1,120/Math.max(s1,s2));
