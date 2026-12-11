@@ -461,6 +461,7 @@ html .vip form{margin:0}
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
+<div class="fbtop"><div class="wrap fbtop-in"><span class="fbtop-c"><svg class="fl" viewBox="0 0 30 20" width="26" height="18" aria-hidden="true"><rect width="30" height="20" rx="2.5" fill="#fff"/><path d="M2.5 0H7.5V20H2.5A2.5 2.5 0 0 1 0 17.5V2.5A2.5 2.5 0 0 1 2.5 0Z" fill="#e5322d"/><path d="M22.5 0H27.5A2.5 2.5 0 0 1 30 2.5V17.5A2.5 2.5 0 0 1 27.5 20H22.5Z" fill="#e5322d"/><path fill="#e5322d" d="M15 3.2l1.5 2.8 1.2-.5-.4 4.2 1.7-1.4.5 1.2 2-.5-.6 1.9.9.5-3.3 2.9.3 1-3.9-.5.2 3.3h-.9l.2-3.3-3.9.5.3-1-3.3-2.9.9-.5-.6-1.9 2 .5.5-1.2 1.7 1.4-.4-4.2 1.2.5z"/></svg><b>Canada</b></span><span class="fbtop-cur">CAD</span><div class="fblang" role="group" aria-label="Language"><button type="button" class="on" aria-pressed="true" data-l="en">EN</button><button type="button" aria-pressed="false" data-l="fr">FR</button></div></div></div>
 <p class="banner">24 promotions are on now, including Premium Filter Tips at $89 a case when you buy 10. <a href="https://www.froggabio.com/promotions">See all offers</a></p>
 
 <header class="head">
@@ -1032,5 +1033,16 @@ html body .vip h2.vip-h .shh-img{display:block;width:clamp(150px,14vw,200px);hei
 
 
 
-</style></body>
+</style><style id="fb-top">
+html body .fbtop{background:#e9ede7;border-bottom:1px solid #dfe5dc}
+html body .fbtop-in{display:flex;justify-content:flex-end;align-items:center;gap:18px;min-height:46px;padding-top:4px;padding-bottom:4px}
+html body .fbtop-c{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:#1b2124}
+html body .fbtop-c b{font-weight:600}
+html body .fbtop-c .fl{border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+html body .fbtop-cur{font-size:15px;color:#555}
+html body .fblang{display:inline-flex;border:1px solid #cfd6cc;border-radius:999px;padding:3px;background:#eef1eb}
+html body .fblang button{font:inherit;font-size:14px;font-weight:600;border:0;background:transparent;color:#555;padding:6px 14px;border-radius:999px;cursor:pointer;min-width:44px}
+html body .fblang button.on{background:#1d6b3a;color:#fff}
+html body .fblang button:not(.on):hover{color:var(--g)}
+</style><script>(function(){var g=document.querySelector('.fblang');if(!g)return;g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(g.children,function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',String(on))});try{localStorage.setItem('fblang',b.dataset.l)}catch(_){}});try{var s=localStorage.getItem('fblang');if(s){var t=g.querySelector('[data-l='+s+']');if(t)t.click()}}catch(_){}})();</script></body>
 </html>
