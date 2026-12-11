@@ -1057,5 +1057,11 @@ html body .cards .card-arrow{width:28px!important;height:28px!important}
 }</style><style id="fb-vipord">html body .vip .vip-text{display:flex!important;flex-direction:row;align-items:center;gap:28px;flex-wrap:nowrap}
 html body .vip .vip-text h2.vip-h{order:1;margin:0!important;flex:0 0 auto;width:auto!important}
 html body .vip .vip-text p.vip-sub{order:2;margin:0!important;padding:0!important;white-space:nowrap;font-size:18.8px!important}
-@media(max-width:700px){html body .vip .vip-text{flex-wrap:wrap;gap:12px}}</style></body>
+@media(max-width:700px){html body .vip .vip-text{flex-wrap:wrap;gap:12px}}</style><style id="fb-vipwide">html body .vip{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;align-items:center;column-gap:48px}
+html body .vip .vip-text{width:auto!important}
+html body .vip .vip-text p.vip-sub{font-size:clamp(26px,2.4vw,34px)!important}
+html body .vip form{width:100%!important;max-width:none!important;display:flex!important;align-items:center;gap:12px}
+html body .vip form input{flex:1 1 auto!important;width:auto!important;min-width:0}
+html body .vip form button{flex:0 0 auto}
+@media(max-width:900px){html body .vip{grid-template-columns:1fr!important;row-gap:16px}}</style></body>
 </html>
