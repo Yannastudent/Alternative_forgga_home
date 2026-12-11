@@ -610,7 +610,7 @@ html .vip form{margin:0}
     <div class="vip-text">
       
       <p class="vip-sub">VIP Members</p>
-      <h2 class="vip-h" aria-label="SSShhh !"><b style="--i:0" class="fbw-a">S</b><b style="--i:1" class="fbw-b">S</b><b style="--i:2" class="fbw-a">S</b><b style="--i:3" class="fbw-b">h</b><b style="--i:4" class="fbw-a">h</b><b style="--i:5" class="fbw-b">h</b><i class="fbw-s"></i><b style="--i:6" class="fbw-a">!</b></h2>
+      <h2 class="vip-h" aria-label="Shhh..."><img class="shh-img" src="shhh-bubble.webp" alt="Shhh..." width="520" height="370"></h2>
       
     </div>
     <div class="vip-side">
@@ -1039,5 +1039,12 @@ html body .acts a[aria-expanded=true]{background:var(--cream)}html body .acts .f
 function closeAll(except){bs.forEach(function(b){var p=document.getElementById(b.getAttribute('aria-controls'));if(b!==except){p.hidden=true;b.setAttribute('aria-expanded','false')}})}
 bs.forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var p=document.getElementById(b.getAttribute('aria-controls')),open=p.hidden;closeAll(b);p.hidden=!open;b.setAttribute('aria-expanded',String(open))})});
 document.addEventListener('click',function(e){if(!e.target.closest('.fbdd'))closeAll()});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()})})();</script></body>
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()})})();</script><style id="fb-shhimg">
+html body .vip h2.vip-h{height:auto!important;padding:4px 0 4px 12px!important;margin:16px 0 0!important;line-height:0!important;font-size:0!important;animation:none!important}
+html body .vip h2.vip-h .shh-img{display:block;width:clamp(150px,14vw,200px);height:auto;transform-origin:20% 90%;animation:fbshh 2.6s ease-in-out infinite;will-change:transform}
+html body .vip h2.vip-h:hover .shh-img{animation:fbshhk .5s ease-in-out infinite}
+@keyframes fbshh{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(2.5deg) scale(1.07)}}
+@keyframes fbshhk{0%,100%{transform:rotate(-6deg) scale(1.08)}50%{transform:rotate(6deg) scale(1.08)}}
+@media(prefers-reduced-motion:reduce){html body .vip h2.vip-h .shh-img{animation:none}}
+</style></body>
 </html>
